@@ -1,0 +1,8 @@
+train_c.csv
+test_c.csv
+ex_c.csv
+submission.csv
+submission_own.csv
+submission_lightgbm.csv
+.ipynb_checkpoints/
+catboost_info/
